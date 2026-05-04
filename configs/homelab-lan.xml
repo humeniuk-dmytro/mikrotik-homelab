@@ -1,0 +1,9 @@
+<network connections='1'>
+  <name>homelab-lan</name>
+  <uuid>4362b581-7f00-40a9-9f5f-8c1ac6a2636e</uuid>
+  <bridge name='virbr-lan' stp='on' delay='0'/>
+  <mac address='52:54:00:23:c2:b9'/>
+  <ip address='10.10.10.254' netmask='255.255.255.0'>
+  </ip>
+</network>
+
