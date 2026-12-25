@@ -4,8 +4,7 @@ A virtualized MikroTik Cloud Hosted Router (CHR) running on Linux KVM.
 Demonstrates a complete edge-router setup: dual-interface routing, NAT,
 stateful firewall, DHCP server, and DNS forwarding.
 
-Built as part of building hands-on networking and homelab experience
-to complement my Computer Networks degree (NAU) and Python development work.
+A hands-on lab that complements my Computer Networks degree (NAU).
 
 ## Topology
 
@@ -65,11 +64,7 @@ to complement my Computer Networks degree (NAU) and Python development work.
 4. Boot the VM with `virt-install --import`
 5. Apply the config: `/import initial-config.rsc`
 
-## Why this matters
+## Next steps
 
-Most "I learned networking" portfolios stop at packet tracer screenshots.
-This is a real RouterOS instance handling real traffic on a real Linux
-hypervisor — the same stack used in production by ISPs and homelabs.
-
-Next phase: spin up a second VM as a LAN client, verify NAT translation
-in `/ip firewall connection`, and add Prometheus exporter for metrics.
+- Add a second VM as a LAN client and check NAT translation in `/ip firewall connection`
+- Export metrics to Prometheus
